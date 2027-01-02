@@ -14,7 +14,7 @@ class Student(BaseModel):
 response = groq.chat.completions.create(
     model="openai/gpt-oss-20b",
     messages=[
-        {"role": "system", "content": "Extract student information from the text. If something is not mentioned use null"},
+        {"role": "system", "content": "Extract student information from the text. If something is not mentioned use null then"},
         {
             "role": "user",
             "content": "mera naam kya hai ?",
