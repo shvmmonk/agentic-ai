@@ -39,3 +39,8 @@ while True:
         "role":"assistant",
         "content":reply
     })
+
+    print("--History--")
+    for message in history:
+        print(message["role"], ":", message["content"])
+        print("-------")
